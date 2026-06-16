@@ -45,10 +45,10 @@ const varelaRound = Varela_Round({
 export const metadata: Metadata = {
   metadataBase: new URL(getFrontendBaseUrl()),
   title: {
-    default: 'ChordMini - Chord Recognition and Beat Tracking with LLM',
-    template: '%s | ChordMini'
+    default: 'Chord Sync Player',
+    template: '%s | Chord Sync Player'
   },
-  description: 'Advanced music analysis platform with AI-powered chord recognition, beat detection, and synchronized lyrics. Analyze YouTube videos and audio files to discover chord progressions, beats, and musical structure.',
+  description: 'Personal YouTube chord, capo, diagram, and lyrics sync player.',
   keywords: [
     'chord recognition',
     'music analysis',
@@ -112,10 +112,10 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://chordmini.me',
-    siteName: 'ChordMini',
-    title: 'ChordMini - Chord Recognition and Beat Tracking with LLM',
-    description: 'Advanced music analysis platform with AI-powered chord recognition, beat detection, and synchronized lyrics.',
+    url: 'https://chords.ymt-systems.com',
+    siteName: 'Chord Sync Player',
+    title: 'Chord Sync Player',
+    description: 'Personal YouTube chord, capo, diagram, and lyrics sync player.',
     images: [
       {
         url: '/chordMiniLogo.webp',
@@ -127,15 +127,15 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'ChordMini - Chord Recognition and Beat Tracking with LLM',
-    description: 'Advanced music analysis platform with AI-powered chord recognition, beat detection, and synchronized lyrics.',
+    title: 'Chord Sync Player',
+    description: 'Personal YouTube chord, capo, diagram, and lyrics sync player.',
     images: ['/chordMiniLogo.webp'],
   },
   verification: {
     google: 'google-site-verification-code', // To be replaced with actual verification code
   },
   alternates: {
-    canonical: 'https://chordmini.me',
+    canonical: 'https://chords.ymt-systems.com',
   },
 };
 

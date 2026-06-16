@@ -11,6 +11,10 @@ import { preloadFirebase } from '@/config/firebase';
  */
 export default function FirebaseInitializer() {
   useEffect(() => {
+    if (process.env.NEXT_PUBLIC_DISABLE_FIREBASE === 'true') {
+      return;
+    }
+
     // PERFORMANCE FIX: Initialize Firebase immediately to prevent cache check race condition
     // During cold starts, audio extraction was starting before Firebase initialized,
     // causing cache checks to be bypassed and unnecessary backend calls

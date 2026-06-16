@@ -1,5 +1,5 @@
-import NewHomePageContent from '@/components/homepage/NewHomePageContent';
+import SyncPlayerApp from '@/components/sync-player/SyncPlayerApp';
 
 export default function Home() {
-  return <NewHomePageContent />;
+  return <SyncPlayerApp />;
 }
